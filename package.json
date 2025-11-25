@@ -1,0 +1,16 @@
+{
+  "name": "awd-book-challenge",
+  "version": "1.0.0",
+  "description": "IT book library frontend using TypeScript and plain DOM manipulation.",
+  "scripts": {
+    "build": "tsc",
+    "start": "serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.5",
+    "typescript": "^5.9.3"
+  }
+}
